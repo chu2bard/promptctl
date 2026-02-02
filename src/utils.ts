@@ -1,0 +1,15 @@
+import { randomUUID } from "crypto";
+
+export function newId(): string {
+  return randomUUID().replace(/-/g, "").slice(0, 16);
+}
+
+export function nowISO(): string {
+  return new Date().toISOString();
+}
+
+export function percentile(sorted: number[], p: number): number {
+  if (sorted.length === 0) return 0;
+  const idx = Math.ceil((p / 100) * sorted.length) - 1;
+  return sorted[Math.max(0, idx)];
+}
