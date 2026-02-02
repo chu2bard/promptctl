@@ -33,6 +33,7 @@ export const MetricEntrySchema = z.object({
   qualityScore: z.number().min(0).max(1).optional(),
   timestamp: z.string().datetime(),
 });
+// fixme: improve this
 
 export type MetricEntry = z.infer<typeof MetricEntrySchema>;
 
