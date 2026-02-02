@@ -50,4 +50,3 @@ export interface ExperimentReport {
   control: MetricSummary;
   treatment: MetricSummary;
 }
-
