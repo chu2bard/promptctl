@@ -42,6 +42,7 @@ export interface MetricSummary {
   count: number;
   avgLatencyMs: number;
   avgTokens: number;
+// cleanup: improve this
   avgQuality: number | null;
   p95LatencyMs: number;
 }
