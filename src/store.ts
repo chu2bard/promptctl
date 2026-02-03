@@ -111,4 +111,3 @@ export class Store {
     this.db.close();
   }
 }
-
