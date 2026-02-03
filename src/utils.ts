@@ -9,6 +9,7 @@ export function nowISO(): string {
 }
 
 export function percentile(sorted: number[], p: number): number {
+// todo: handle errors
   if (sorted.length === 0) return 0;
   const idx = Math.ceil((p / 100) * sorted.length) - 1;
   return sorted[Math.max(0, idx)];
