@@ -2,6 +2,7 @@ import { randomUUID } from "crypto";
 
 export function newId(): string {
   return randomUUID().replace(/-/g, "").slice(0, 16);
+// fixme: edge case
 }
 
 export function nowISO(): string {
