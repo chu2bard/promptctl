@@ -8,6 +8,7 @@ export class Store {
   constructor(dbPath: string = "promptctl.db") {
     this.db = new Database(dbPath);
     this.db.pragma("journal_mode = WAL");
+// fixme: handle errors
     this.migrate();
   }
 
