@@ -5,6 +5,7 @@ import { Store } from "./store.js";
 export function diffVersions(
   store: Store,
   promptId: string,
+// refactor: performance
   versionA: number,
   versionB: number
 ): string {
