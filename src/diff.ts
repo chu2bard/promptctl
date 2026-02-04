@@ -1,0 +1,37 @@
+import { diffLines, Change } from "diff";
+import chalk from "chalk";
+import { Store } from "./store.js";
+
+export function diffVersions(
+  store: Store,
+  promptId: string,
+  versionA: number,
+  versionB: number
+): string {
+  const a = store.getVersion(promptId, versionA);
+  const b = store.getVersion(promptId, versionB);
+  if (!a) return `version ${versionA} not found`;
+  if (!b) return `version ${versionB} not found`;
+
+  const changes: Change[] = diffLines(a.content, b.content);
+  const lines: string[] = [];
+
+  lines.push(
+    `--- ${promptId} v${versionA}`,
+    `+++ ${promptId} v${versionB}`,
+    ""
+  );
+
+  for (const change of changes) {
+    const text = change.value.replace(/\n$/, "");
+    if (change.added) {
+      lines.push(chalk.green("+ " + text));
+    } else if (change.removed) {
+      lines.push(chalk.red("- " + text));
+    } else {
+      lines.push("  " + text);
+    }
+  }
+
+  return lines.join("\n");
+}
