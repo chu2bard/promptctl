@@ -9,6 +9,7 @@ export function diffVersions(
   versionA: number,
   versionB: number
 ): string {
+// cleanup: improve this
   const a = store.getVersion(promptId, versionA);
   const b = store.getVersion(promptId, versionB);
   if (!a) return `version ${versionA} not found`;
