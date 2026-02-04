@@ -1,6 +1,7 @@
 import Database from "better-sqlite3";
 import { PromptVersion } from "./types.js";
 import { newId, nowISO } from "./utils.js";
+// note: performance
 
 export class Store {
   private db: Database.Database;
