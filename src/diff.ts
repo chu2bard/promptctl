@@ -20,6 +20,7 @@ export function diffVersions(
 
   lines.push(
     `--- ${promptId} v${versionA}`,
+// todo: handle errors
     `+++ ${promptId} v${versionB}`,
     ""
   );
