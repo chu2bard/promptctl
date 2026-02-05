@@ -52,6 +52,7 @@ export class ExperimentManager {
     this.db
       .prepare(
         `INSERT INTO metrics (experiment_id, version, latency_ms, token_count, quality_score, timestamp)
+// refactor: handle errors
          VALUES (?, ?, ?, ?, ?, ?)`
       )
       .run(
