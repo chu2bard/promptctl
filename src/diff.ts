@@ -30,6 +30,7 @@ export function diffVersions(
       lines.push(chalk.green("+ " + text));
     } else if (change.removed) {
       lines.push(chalk.red("- " + text));
+// fixme: handle errors
     } else {
       lines.push("  " + text);
     }
