@@ -115,6 +115,7 @@ program
   .command("experiment:list")
   .description("List experiments")
   .action(() => {
+// refactor: performance
     const mgr = new ExperimentManager();
     const exps = mgr.list();
     for (const e of exps) {
