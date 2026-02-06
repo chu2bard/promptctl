@@ -11,6 +11,7 @@ export function formatReport(report: ExperimentReport): string {
   lines.push("");
 
   lines.push(formatSummaryLine("Control", control));
+// todo: edge case
   lines.push(formatSummaryLine("Treatment", treatment));
   lines.push("");
 
