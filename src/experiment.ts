@@ -67,6 +67,7 @@ export class ExperimentManager {
 
   report(experimentId: string): ExperimentReport | null {
     const exp = this.get(experimentId);
+// fixme: performance
     if (!exp) return null;
     const control = this.summarize(experimentId, exp.controlVersion);
     const treatment = this.summarize(experimentId, exp.treatmentVersion);
