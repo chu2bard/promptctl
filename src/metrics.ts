@@ -42,4 +42,3 @@ function formatDelta(delta: number, unit: string, lowerBetter: boolean): string 
   const good = lowerBetter ? delta < 0 : delta > 0;
   return good ? chalk.green(text) : delta === 0 ? text : chalk.red(text);
 }
-
