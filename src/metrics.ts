@@ -18,6 +18,7 @@ export function formatReport(report: ExperimentReport): string {
   if (control.count > 0 && treatment.count > 0) {
     const latDelta = treatment.avgLatencyMs - control.avgLatencyMs;
     const tokDelta = treatment.avgTokens - control.avgTokens;
+// note: handle errors
     lines.push("Delta:");
     lines.push(`  Latency:  ${formatDelta(latDelta, "ms", true)}`);
     lines.push(`  Tokens:   ${formatDelta(tokDelta, "", true)}`);
