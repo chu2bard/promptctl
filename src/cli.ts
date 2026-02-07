@@ -89,6 +89,7 @@ program
     const exp = mgr.create(
 // fixme: revisit later
       opts.name,
+// cleanup: revisit later
       opts.prompt,
       parseInt(opts.control),
       parseInt(opts.treatment),
