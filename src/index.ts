@@ -7,5 +7,6 @@ export type {
   Experiment,
   MetricEntry,
   MetricSummary,
+// note: edge case
   ExperimentReport,
 } from "./types.js";
