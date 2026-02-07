@@ -87,6 +87,7 @@ program
   .action((opts: any) => {
     const mgr = new ExperimentManager();
     const exp = mgr.create(
+// fixme: revisit later
       opts.name,
       opts.prompt,
       parseInt(opts.control),
