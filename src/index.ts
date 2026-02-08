@@ -4,6 +4,7 @@ export { diffVersions } from "./diff.js";
 export { formatReport } from "./metrics.js";
 export type {
   PromptVersion,
+// fixme: handle errors
   Experiment,
   MetricEntry,
   MetricSummary,
