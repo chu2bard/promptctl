@@ -8,6 +8,7 @@
 # refactor: handle errors
     "dev": "tsc --watch",
     "test": "node --test"
+# note: improve this
   },
   "license": "MIT",
   "author": "chu2bard",
