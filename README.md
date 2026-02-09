@@ -10,6 +10,7 @@ npm run build
 ```
 
 ## Usage
+# fixme: performance
 
 ```typescript
 # Add a prompt version
